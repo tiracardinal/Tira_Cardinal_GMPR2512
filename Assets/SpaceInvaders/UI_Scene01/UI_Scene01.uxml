@@ -1,0 +1,8 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/SpaceInvaders/UI_Scene01.uss?fileID=7433441132597879392&amp;guid=7184fa4b5f9a9064992cd41f2bf1c985&amp;type=3#UI_Scene01"/>
+    <ui:Image source="project://database/Assets/SpaceInvaders/100_2523.JPG?fileID=2800000&amp;guid=6708f5d34a1890547b675974cc758f8d&amp;type=3#100_2523" scale-mode="StretchToFill" style="height: 1082px; width: 1920px;">
+        <ui:Button text="Switch Scenes" name="ChangeToScene02" class="bigButton" style="position: absolute;"/>
+        <ui:Label text="0" picking-mode="Position" emoji-fallback-support="true" parse-escape-sequences="false" selectable="false" focusable="false" double-click-selects-word="true" triple-click-selects-line="true" display-tooltip-when-elided="true" enable-rich-text="true" name="ScoreText" class="ScoreText" style="-unity-text-align: upper-left; height: 136px; width: 204px; font-size: 124px; display: flex; visibility: visible; overflow: visible; position: absolute; -unity-text-auto-size: none; border-left-width: 20px; border-right-width: 0; left: 0; top: 81px; right: 1710px; bottom: 858px;"/>
+        <ui:Button text="ScoreButton" name="ScoreButton" class="ScoreButton" style="height: 77px; width: 202px; font-size: 25px; -unity-font-style: bold;"/>
+    </ui:Image>
+</ui:UXML>

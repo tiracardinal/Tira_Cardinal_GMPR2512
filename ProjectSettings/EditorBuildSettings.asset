@@ -5,8 +5,32 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
+  - enabled: 0
+    path: Assets/Pinball/Scenes/Pinball.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 0
+    path: Assets/SpaceInvaders/Scenes/SpaceInvaders.unity
+    guid: 1f1f17bf5768813468da7ef2293f03e4
+  - enabled: 0
+    path: Assets/SpaceInvaders/Scenes/Scene01.unity
+    guid: 47a9adedc8366b741b1fe0138dda4d99
+  - enabled: 0
+    path: Assets/SpaceInvaders/Scenes/MainMenu.unity
+    guid: dce091510ee2bfd4fbed2b50fc3cb6e8
+  - enabled: 0
+    path: Assets/SpaceInvaders/Scenes/Level01.unity
+    guid: 4af6a9ee943f2884891b38ab4b695633
+  - enabled: 0
+    path: Assets/SpaceInvaders/Scenes/Level02.unity
+    guid: 016669d7a3ec1394585ab59cbf147a27
+  - enabled: 1
+    path: Assets/Platformer/Scenes/PlatformLevel01.unity
+    guid: 64663b98b5bd37e4f84e748dd66bf4c7
+  - enabled: 1
+    path: Assets/Platformer/Scenes/PlatformLevel02.unity
+    guid: fe75f75b4771e1a4997f1c97c264c1ed
+  - enabled: 1
+    path: Assets/Platformer/Scenes/StartScreenPlatformer.unity
+    guid: 82266e286713f13468599bb2ffbde1b9
   m_configObjects:
-    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: c3a5fd6c27664054a9206c3106d41e45, type: 3}

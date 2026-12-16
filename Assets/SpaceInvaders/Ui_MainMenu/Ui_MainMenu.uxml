@@ -1,0 +1,7 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Label text="Space Invaders" style="-unity-font-style: bold; font-size: 100px; -unity-text-align: upper-center;"/>
+    <ui:Label text="Shoot all aliens while dodging bullets!" enabled="true" style="font-size: 27px; align-self: center; -unity-font-style: bold;"/>
+    <ui:Button text="Start" name="StartButton" enabled="true" style="font-size: 40px; -unity-font-style: bold; width: 250px; height: 100px; justify-content: center; align-self: center; align-content: center; background-color: rgb(255, 34, 148); -unity-background-image-tint-color: rgb(255, 255, 255); border-top-width: 1px;"/>
+    <ui:Label text="" name="ResultText" style="align-self: center; align-content: center; -unity-font-style: bold; font-size: 101px;"/>
+    <ui:Label text="" name="ScoreText" style="align-self: center; align-content: center; -unity-font-style: bold; font-size: 52px;"/>
+</ui:UXML>

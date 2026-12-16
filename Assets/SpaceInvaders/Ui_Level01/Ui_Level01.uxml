@@ -1,0 +1,4 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:Label text="Level 1" name="" style="font-size: 40px; -unity-font-style: bold; max-width: 315px; width: 315px;"/>
+    <ui:Label text="0" name="ScoreText" style="font-size: 45px; -unity-font-style: bold; max-width: 100px;"/>
+</ui:UXML>
